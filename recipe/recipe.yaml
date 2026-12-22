@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.1"
+  version: "0.2.2"
 
 package:
   name: jupyter-mcp-manager
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/j/jupyter-mcp-manager/jupyter_mcp_manager-${{ version }}.tar.gz
-  sha256: 3bc411f334de08b94cf5dcbad2d5ae0364fb4da269e75191aa9becd84c01dd18
+  sha256: 6bf06c184f86da1046c80430ece7fdd18c1ac0ebf984027f31f25d874f49f0b0
 
 build:
   number: 0
